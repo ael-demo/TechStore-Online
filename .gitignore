@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+*.log
+cookies.txt
+.DS_Store
+instance/
+*.db
