@@ -153,15 +153,15 @@ border-radius: 4px;
 
 ## Product Images - Category Specific
 
-Use these EXACT image URLs for each category:
+Images are served locally from `static/images/`, not from an external placeholder service — this removes any dependency on a third-party host staying online:
 
 ```python
 CATEGORY_IMAGES = {
-    'Laptops': 'https://www.techtarget.com/rms/onlineimages/hp_elitebook_mobile.jpg',
-    'Smartphones': 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2FZ4ytEzy3BnB8kt3XrK3F77zNZfQN0vvUxMJ-PgQvw&s=10',
-    'Headphones': 'https://picography.co/wp-content/uploads/2019/05/picography-wireless-headphones.jpg',
-    'Smartwatches': 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNPGm9diMQo0uhFI5X6bOU4qFoFF-itF7JmfgUsl1sug&s=10',
-    'Cameras': 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_PsGHqrbNk3ffd_S139NmbyaGtkG2zkpqn5cgrbcSCg&s=10'
+    'Laptops': '/static/images/laptop.png',
+    'Smartphones': '/static/images/smartphone.png',
+    'Headphones': '/static/images/headphone.png',
+    'Smartwatches': '/static/images/smartwatch.png',
+    'Cameras': '/static/images/camera.png'
 }
 ```
 
