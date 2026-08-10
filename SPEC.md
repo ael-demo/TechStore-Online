@@ -598,26 +598,32 @@ CREATE TABLE orders (
 
 **CRITICAL**: This is the most important component - must be exactly as specified
 
+**CRITICAL — every product card MUST link to its product detail page.** The image, title, and price must be wrapped in an `<a href="/product/{id}">` linking to that product's detail page — this is the only way a user can navigate from a card to the full product page, so it cannot be omitted. Do not rely on the "Add to Cart" button alone; that only adds the item, it does not navigate anywhere.
+
 **HTML Structure**:
 ```html
 <div class="product-card">
-  <div class="product-card__image-wrapper">
-    <img src="[category-image-url]" alt="Product" class="product-card__image">
-    <span class="product-card__badge">Sale</span>
-  </div>
-  <p class="product-card__brand">TECHNOVA</p>
-  <h3 class="product-card__title">Product Name Here</h3>
-  <div class="product-card__rating">
-    <div class="stars">★★★★☆</div>
-    <span class="product-card__reviews">(24)</span>
-  </div>
-  <div class="product-card__price">
-    <span class="product-card__price--current">$999.99</span>
-    <span class="product-card__price--original">$1299.99</span>
-  </div>
+  <a href="/product/{id}" class="product-card__link">
+    <div class="product-card__image-wrapper">
+      <img src="[category-image-url]" alt="Product" class="product-card__image">
+      <span class="product-card__badge">Sale</span>
+    </div>
+    <p class="product-card__brand">TECHNOVA</p>
+    <h3 class="product-card__title">Product Name Here</h3>
+    <div class="product-card__rating">
+      <div class="stars">★★★★☆</div>
+      <span class="product-card__reviews">(24)</span>
+    </div>
+    <div class="product-card__price">
+      <span class="product-card__price--current">$999.99</span>
+      <span class="product-card__price--original">$1299.99</span>
+    </div>
+  </a>
   <button class="btn btn--primary btn--small btn--block">Add to Cart</button>
 </div>
 ```
+
+Note: the "Add to Cart" button sits **outside** the `<a>` tag — an interactive button nested inside a link is invalid HTML and causes unpredictable click behavior. Style `.product-card__link` as `display: block; text-decoration: none; color: inherit;` so it doesn't visually look like a link.
 
 **Dimensions**:
 - Card width: Auto (grid controlled)
