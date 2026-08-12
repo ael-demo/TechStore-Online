@@ -4,5 +4,6 @@ __pycache__/
 *.log
 cookies.txt
 .DS_Store
-database/*.db
+instance/
+*.db
 docs/*.docx
