@@ -6,3 +6,4 @@ cookies.txt
 .DS_Store
 instance/
 *.db
+docs/*.docx

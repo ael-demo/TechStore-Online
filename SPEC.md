@@ -153,15 +153,15 @@ border-radius: 4px;
 
 ## Product Images - Category Specific
 
-Use a placeholder image service for now — real product photography to follow in a later pass. Use these EXACT placeholder URLs for each category:
+Images are served locally from `static/images/`, not from an external placeholder service — this removes any dependency on a third-party host staying online:
 
 ```python
 CATEGORY_IMAGES = {
-    'Laptops': 'https://placehold.co/600x400/6b7280/ffffff?text=Laptop',
-    'Smartphones': 'https://placehold.co/600x400/6b7280/ffffff?text=Smartphone',
-    'Headphones': 'https://placehold.co/600x400/6b7280/ffffff?text=Headphones',
-    'Smartwatches': 'https://placehold.co/600x400/6b7280/ffffff?text=Smartwatch',
-    'Cameras': 'https://placehold.co/600x400/6b7280/ffffff?text=Camera'
+    'Laptops': '/static/images/laptop.png',
+    'Smartphones': '/static/images/smartphone.png',
+    'Headphones': '/static/images/headphone.png',
+    'Smartwatches': '/static/images/smartwatch.png',
+    'Cameras': '/static/images/camera.png'
 }
 ```
 
@@ -169,7 +169,7 @@ CATEGORY_IMAGES = {
 
 ---
 
-## Fictitious Brand Names
+## Fictitious Brand Names - YouTube Safe
 
 **Use ONLY these fictitious brands** (NO real company names):
 
@@ -294,7 +294,7 @@ CREATE TABLE orders (
    - Label: "Biggest Offer Revealed" (14px, medium gray)
    - Title: "MORE DEALS INSIDE UP TO 50% OFF" (42px, bold, uppercase, dark gray)
    - Link: "Shop Now →" (14px, blue, semibold)
-   - Product image on right (absolute position, 400px max-width) — use a placeholder image for now, real marketing creative to follow
+   - Product image on right (absolute position, 400px max-width)
 
 2. **Promo Cards** (3 cards, grid layout):
    ```

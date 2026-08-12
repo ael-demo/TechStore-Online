@@ -443,7 +443,14 @@ python app.py
 
 ---
 
-## Demo-Specific Notes
+## Workshop-Specific Notes
+
+**This project is part of Module 4 - Claude Code for Developers**
+
+**Exercise 4.1**: Build from SPEC.md (this is the starting point)
+**Exercise 4.2**: Debug intentional bugs in cart logic and pricing
+**Exercise 4.3**: Generate documentation (README, docstrings)
+**Exercise 4.4**: Create PR with proper description and review
 
 **Remember**: 
 - This is a learning project, not production code
