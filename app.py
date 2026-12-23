@@ -539,6 +539,16 @@ def api_remove_from_cart():
     })
 
 
+@app.route('/api/cart/items', methods=['GET'])
+def api_cart_items():
+    """API: Get cart items with full product details and totals"""
+    return jsonify({
+        'success': True,
+        'items': get_cart_items(),
+        'totals': calculate_cart_total()
+    })
+
+
 @app.route('/api/cart/summary')
 def api_cart_summary():
     """API: Get cart summary"""
